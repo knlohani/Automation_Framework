@@ -9,6 +9,7 @@ from config import Config  # Configuration file holding credentials
 
 
 # @pytest.mark.regression
+#test
 
 def test_verify_login_url(page):
     login_page = LoginPage(page)
